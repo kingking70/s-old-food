@@ -1,0 +1,140 @@
+.dish-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.dish-card:hover {
+  transform: translateY(-5px);
+}
+
+.food-model-container {
+  height: 200px;
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.food-model-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.dish-header {
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dish-header:hover {
+  background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+}
+
+.dish-name {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.expand-icon {
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+.dish-content {
+  padding: 25px;
+  background: white;
+  overflow: hidden;
+}
+
+.content-section {
+  margin-bottom: 25px;
+}
+
+.content-section:last-child {
+  margin-bottom: 0;
+}
+
+.content-section h4 {
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f093fb;
+  display: inline-block;
+}
+
+.content-section p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.content-section ul, .content-section ol {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.content-section li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.content-section ol li {
+  margin-bottom: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dish-card {
+    margin: 0 10px;
+  }
+  
+  .dish-header {
+    padding: 18px 20px;
+  }
+  
+  .dish-name {
+    font-size: 1.2rem;
+  }
+  
+  .dish-content {
+    padding: 20px;
+  }
+  
+  .content-section h4 {
+    font-size: 1rem;
+  }
+  
+  .content-section p, .content-section li {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dish-header {
+    padding: 15px 18px;
+  }
+  
+  .dish-content {
+    padding: 18px;
+  }
+}
