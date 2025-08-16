@@ -40,7 +40,8 @@ function App() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
         >
-          Discover the rich heritage of Singaporean traditional cuisine
+          to be finalised by 15 aug 2026 and earn $$ if not it'd cost me usd$40/yr. 
+          to add other recipes as well.
         </motion.p>
       </motion.div>
 
