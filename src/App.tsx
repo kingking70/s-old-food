@@ -40,8 +40,7 @@ function App() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
         >
-          to be finalised by 15 aug 2026 and earn $$ if not it'd cost me usd$40/yr. 
-          to add other recipes as well.
+          idky the domain s-old.food that i own is dangerous. for now, i'll just use the netlify.app version
         </motion.p>
       </motion.div>
 
